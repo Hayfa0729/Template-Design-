@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: url("harry_potter.jpg") no-repeat center center/cover;
+  font-family: Georgia, serif;
+  color: #f5e6c8;
+}
+
+/* Overlay */
+.overlay {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  text-align: center;
+  padding: 20px;
+}
+
+/* Quote */
+#quote {
+  font-size: 1.3rem;
+  max-width: 500px;
+  margin: 15px 0;
+  transition: opacity 0.4s ease;
+}
+
+/* Buttons */
+button {
+  margin: 8px;
+  padding: 12px 20px;
+  background: #c9a227;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

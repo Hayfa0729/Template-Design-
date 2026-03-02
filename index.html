@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wizarding World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Music -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="overlay">
+  <h1>🪄 Welcome to the Wizarding World</h1>
+  <p id="quote">Click the spell to reveal a message ✨</p>
+
+  <button onclick="newQuote()">Cast Spell</button>
+  <button onclick="toggleMusic()">🎵 Play / Pause</button>
+  <button onclick="showAlways()">✨ After all this time</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
